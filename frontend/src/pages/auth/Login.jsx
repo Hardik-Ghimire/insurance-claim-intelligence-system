@@ -1,19 +1,22 @@
+import { Link } from 'react-router-dom'
 import Brand from '../../components/Brand'
 import LoginForm from '../../components/auth/LoginForm'
 import '../../styles/Login.css'
 
 export default function Login() {
   return (
-    <main className="login">
-      <header className="login-brand">
-        <Brand />
+    <div className="login">
+      <header className="login-header">
+        <div className="login-brand"><Brand /></div>
+        <Link to="/"><span aria-hidden="true">←</span> Back to home</Link>
       </header>
-      <aside className="login-landscape">
-        <h2>Your policies.<br />Your claims.<br />One place.</h2>
-      </aside>
-      <div className="login-panel">
+      <main>
+        <aside className="login-landscape">
+          <h2>Your policy and claims</h2>
+          <p>Access your insurance records in one place.</p>
+        </aside>
         <LoginForm />
-      </div>
-    </main>
+      </main>
+    </div>
   )
 }
