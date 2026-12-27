@@ -1,0 +1,62 @@
+.home, .home * { box-sizing: border-box; }
+.home {
+  --green: #00675c;
+  --edge: 5.6vw;
+  width: 100%;
+  min-height: 100dvh;
+  background: #faf8f2;
+  color: #112f38;
+  font: clamp(14px, 1.07vw, 20px)/1.45 Inter, "Segoe UI", sans-serif;
+}
+.home main { width: 100%; padding: 0; border-radius: 0; background: transparent; }
+.home a { text-decoration: none; color: inherit; }
+.home a:focus-visible { outline: 3px solid #b5512b; outline-offset: 5px; }
+.home-header, .home-brand, .home-region, .home-action, .home-eyebrow, .home h2 {
+  display: flex;
+  align-items: center;
+}
+.home-header { padding: 1.8vw var(--edge); gap: 12.5vw; }
+.home-brand { margin-right: auto; gap: .32em; font-size: clamp(22px, 1.8vw, 34px); font-weight: 750; letter-spacing: -.045em; }
+.home-brand svg { width: 1.45em; }
+.home-region { gap: 1.2em; color: #49626b; font-weight: 600; }
+.home .home-action {
+  justify-content: center;
+  gap: .9em;
+  width: fit-content;
+  min-height: 44px;
+  padding: .8em 2.1em;
+  background: var(--green);
+  color: white;
+  border-radius: 7px;
+  font-weight: 600;
+}
+.home-action:hover { background: #103e37; }
+.home-hero {
+  padding: 5.4vw var(--edge) 6.35vw;
+  background: #f7ecd5 url('../assets/member-valley.svg') right bottom / 62% 100% no-repeat;
+}
+.home-eyebrow { font-size: .82em; text-transform: uppercase; letter-spacing: .11em; font-weight: 750; color: var(--green); }
+.home-hero .home-eyebrow { font-size: .94em; gap: 1em; }
+.home-hero .home-eyebrow::before { content: ""; width: 2.5vw; height: 3px; background: #c56338; }
+.home h1, .home h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; letter-spacing: -.035em; }
+.home h1 { font-size: 5.45vw; line-height: 1.04; margin: 2.1vw 0 2.9vw -.05em; }
+.home p { margin: 0; color: #50656c; }
+.home-hero p { width: 33vw; font-size: max(17px, 1.48vw); }
+.home-hero .home-action { margin-top: 3.1vw; padding: 1.11em 1.7em; }
+.home-services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.3vw; padding: 2.5vw var(--edge); }
+.home-services a { border-top: 1px solid #a9b3a7; padding-top: 1.1vw; }
+.home h2 { justify-content: space-between; font-size: max(23px, 2.05vw); margin: .55em 0 .45em; line-height: 1.2; }
+.home h2 svg { color: var(--green); margin-right: .6em; font-size: .72em; }
+.home-services a:hover h2 { color: var(--green); }
+@media (max-width: 800px) {
+  .home-header { padding-block: 16px; gap: 10px; }
+  .home-region { display: none; }
+  .home-header .home-action { padding: 10px 16px; }
+  .home-hero { padding-block: 36px 58vw; background-size: 100% 60vw; }
+  .home-hero .home-eyebrow::before { width: 32px; }
+  .home h1 { font-size: 12vw; margin-block: 20px; }
+  .home-hero p { width: min(100%, 38ch); }
+  .home-hero .home-action { margin-top: 22px; }
+  .home-services { grid-template-columns: 1fr; gap: 24px; padding-block: 28px; }
+  .home-services a { padding-top: 14px; }
+}
