@@ -58,3 +58,5 @@ development and evaluation.
 ## Project Status
 
 Initial project setup.
+
+See [development setup and architecture](docs/architecture.md).
